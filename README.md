@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://nixos.org/"><img src="https://img.shields.io/badge/Nix-5277C3?logo=nixos&logoColor=white" alt="Nix"/></a>
-  <a href="https://github.com/ApiliumCode/ainglenix/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="License"/></a>
+  <a href="https://github.com/ApiliumCode/ainglenix/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue.svg" alt="License"/></a>
   <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/rust-1.75+-orange.svg" alt="Rust"/></a>
 </p>
 
@@ -113,7 +113,7 @@ This repository is part of the [AIngle](https://github.com/ApiliumCode/aingle) e
 
 ## License
 
-Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for details.
+This project retains its [Apache 2.0 license](LICENSE). AIngle Community 0.17 uses [MPL 2.0](https://www.mozilla.org/MPL/2.0/) for the engine. Separate Enterprise modules and services are offered by contract. Earlier engine releases keep their original terms.
 
 ---
 
